@@ -1,6 +1,6 @@
 # 02 · O maior de três
 
-> Nível: ⭐ · Assuntos: condicionais, operadores lógicos · Criado por: @clehdev · Linguagens: C, Python ou Java
+> Nível: ⭐ · Assuntos: condicionais, operadores lógicos · Criado por: @clehdev · Linguagens: C, Python, Java, JavaScript, TypeScript, Dart ou Go
 
 ## Enunciado
 

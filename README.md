@@ -16,33 +16,50 @@
 
 1. **[Fundamentos](fundamentos/)**: o que acontece quando um programa roda, linguagens compiladas e interpretadas, sintaxe e semântica. Leia antes de qualquer linguagem.
 2. **[Lógica de programação](disciplinas/logica/)**: a base de tudo. Se está começando, comece por aqui.
-3. **Escolha uma linguagem ou disciplina** e siga o roteiro do `README.md` dela.
+3. **Escolha uma linguagem ou disciplina** e siga o roteiro do `README.md` dela. Na dúvida, veja as [profissões](profissoes/) para saber qual linguagem combina com a área que você quer.
    **Quer um projeto com história?** Veja as [Missões da Comunidade — Desafio 2](disciplinas/missoes/).
 4. **Resolva os desafios** e mande sua solução por PR.
 
-O repositório tem três tipos de pasta:
+O repositório segue o mesmo mapa do **[Café de Estudos](https://estudos.unidunedev.workers.dev)**: lá ficam as aulas, aqui ficam os desafios com correção automática.
 
 ```
 estudos/
 ├── fundamentos/      ← leitura: como a programação funciona
-├── linguagens/       ← uma pasta por linguagem (C, Python...)
-└── disciplinas/      ← matérias que valem para qualquer linguagem (lógica, banco de dados...)
+├── disciplinas/      ← matérias que valem para qualquer linguagem (lógica, algoritmos, missões)
+├── linguagens/       ← uma pasta por linguagem (C, Python, Java, JavaScript, TypeScript, Dart, Go)
+├── paradigmas/       ← jeitos de organizar o código (orientação a objetos)
+├── ferramentas/      ← o dia a dia de um dev (Git e GitHub, programar com IA)
+├── bastidores/       ← como o sistema funciona por dentro (banco de dados, segurança)
+└── profissoes/       ← cada área da tecnologia e o que estudar para ela
 ```
 
 | Pasta | O que tem | Linguagens aceitas nos desafios |
 |---|---|---|
 | [`fundamentos/`](fundamentos/) | Como a programação funciona por baixo dos panos | — |
-| [`disciplinas/logica/`](disciplinas/logica/) | Algoritmos, variáveis, condições, repetições, vetores e funções | C, Python ou Java |
-| [`disciplinas/missoes/`](disciplinas/missoes/) | Desafio 2: doze histórias para construir pequenos projetos e aprender com outros alunos | C, Python ou Java |
+| [`disciplinas/logica/`](disciplinas/logica/) | Algoritmos, variáveis, condições, repetições, vetores e funções | Todas |
+| [`disciplinas/algoritmos/`](disciplinas/algoritmos/) | Eficiência, busca, ordenação, pilhas, filas, dicionários e recursão | Todas |
+| [`disciplinas/missoes/`](disciplinas/missoes/) | Desafio 2: histórias para construir pequenos projetos e aprender com outros alunos | Todas |
 | [`linguagens/c/`](linguagens/c/) | Compilação, memória, ponteiros e structs | C |
 | [`linguagens/python/`](linguagens/python/) | Do básico às classes, herança e ambientes virtuais | Python |
 | [`linguagens/java/`](linguagens/java/) | JVM, tipos, classes, herança, interfaces e coleções | Java |
+| [`linguagens/javascript/`](linguagens/javascript/) | A linguagem da web: arrays, funções, DOM e assíncrono | JavaScript |
+| [`linguagens/typescript/`](linguagens/typescript/) | JavaScript com tipos: interfaces, generics e `strict` | TypeScript |
+| [`linguagens/dart/`](linguagens/dart/) | A linguagem do Flutter: null safety, classes e o primeiro app | Dart |
+| [`linguagens/go/`](linguagens/go/) | Simples e rápida: slices, erros como valores e goroutines | Go |
+| [`paradigmas/orientacao-a-objetos/`](paradigmas/orientacao-a-objetos/) | Classes, encapsulamento, herança, polimorfismo e modelagem | Todas |
+| [`ferramentas/git-e-github/`](ferramentas/git-e-github/) | Commits, branches, PRs e conflitos | — (a prova é o seu PR) |
+| [`ferramentas/programando-com-ia/`](ferramentas/programando-com-ia/) | Usar IA sem terceirizar o raciocínio, SDD e revisão | — (exercícios de revisão) |
+| [`bastidores/banco-de-dados-e-sql/`](bastidores/banco-de-dados-e-sql/) | Tabelas, `SELECT`, `JOIN` e modelagem | — |
+| [`bastidores/seguranca-para-devs/`](bastidores/seguranca-para-devs/) | Senhas, segredos, injeção, XSS e o OWASP Top 10 | — |
+| [`profissoes/`](profissoes/) | Front-end, back-end, mobile, QA, DevOps, cibersegurança... | — |
+
+> "Todas" = C, Python, Java, JavaScript, TypeScript, Dart e Go.
 
 Cada linguagem tem um **`sobre.md`**: história, como ela roda, onde é usada no mercado, frameworks, trilhas de carreira e o que os cursos raramente contam.
 
-> 💡 **Linguagem ou disciplina?** "Quero aprender C" → `linguagens/`. "Tenho prova de lógica (ou de banco de dados)" → `disciplinas/`. Os desafios de uma linguagem aceitam só ela; os de disciplina aceitam qualquer linguagem suportada.
+> 💡 **Linguagem ou disciplina?** "Quero aprender C" → `linguagens/`. "Tenho prova de lógica" → `disciplinas/`. Os desafios de uma linguagem aceitam só ela; os de disciplina e de paradigma aceitam qualquer linguagem suportada.
 
-> 🧭 Quer saber **o que estudar para seguir uma carreira** (front-end, back-end, mobile...)? Isso fica no repositório de **trilhas**, que aponta para as pastas daqui.
+> 🧭 Quer saber **o que estudar para seguir uma carreira** (front-end, back-end, mobile...)? Veja a pasta [`profissoes/`](profissoes/).
 
 ## 🧩 Como cada pasta funciona
 
@@ -77,7 +94,7 @@ Um robô roda a sua solução com os testes do desafio. ✅ verde, passou! ❌ v
 
 ### Testando antes de enviar
 
-Com o Python instalado, na pasta do repositório:
+Com o Python instalado (e a linguagem da sua solução), na pasta do repositório:
 
 ```bash
 python scripts/testar.py linguagens/c/desafios/01-ola-mundo/solucoes/seu-username.c

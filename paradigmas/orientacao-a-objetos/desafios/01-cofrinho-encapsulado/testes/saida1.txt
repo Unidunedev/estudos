@@ -1,0 +1,6 @@
+Guardado: 50
+Guardado: 60
+Meta de 100 alcancada!
+Retirado: 30
+Saldo: 80
+Ana: saldo final 80

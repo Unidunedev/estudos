@@ -2,18 +2,18 @@
 
 Aqui ficam os desafios do **segundo desafio da Unidunedev**. As histórias aparecem com animações no [site de missões](https://onboarding.unidunedev.workers.dev/missoes).
 
-Cada missão pode ser resolvida **em C, Python ou Java**, respeitando seu nível. O foco é começar com programas pequenos e, nas missões maiores, praticar registros, funções, classes e objetos. Em C usamos structs e funções, sem classes ou herança.
+Cada missão pode ser resolvida **em C, Python, Java, JavaScript, TypeScript, Dart ou Go**, respeitando seu nível. O foco é começar com programas pequenos e, nas missões maiores, praticar registros, funções, classes e objetos. Em C usamos structs e funções, sem classes ou herança.
 
 ## Como participar
 
 1. Escolha uma missão no [cardápio](https://onboarding.unidunedev.workers.dev/missoes) e leia o enunciado oficial nesta pasta.
 2. Faça um **fork** do repositório `Unidunedev/estudos` para sua conta.
 3. Clone **seu fork** no computador e crie uma branch com um nome como `solucao/desafio-02-meu-user`.
-4. Crie **um único arquivo** na pasta `solucoes/` daquela missão: `seu-username.c`, `seu-username.py` ou `seu-username.java`. O nome deve ser o seu username real do GitHub em minúsculas.
+4. Crie **um único arquivo** na pasta `solucoes/` daquela missão: `seu-username.c`, `.py`, `.java`, `.js`, `.ts`, `.dart` ou `.go`. O nome deve ser o seu username real do GitHub em minúsculas.
 5. Teste com `python scripts/testar.py CAMINHO/DO/SEU/ARQUIVO`. No Windows, pode ser `py`.
 6. Faça commit, push para seu fork e abra PR no repositório original. A liderança revisará o código.
 
-**Importante:** O código pode ter funções, structs, classes e métodos dentro de um arquivo só. No Java, use uma classe `Main` **sem `public`** para que o arquivo tenha o username como nome. O comando `java arquivo.java` é usado pela correção. Para saídas decimais com ponto, configure a formatação com `Locale.US`; a execução padrão do robô Java usa localidade pt-BR.
+**Importante:** O código pode ter funções, structs, classes e métodos dentro de um arquivo só. Cada linguagem lê a entrada de um jeito: veja a seção **"Nos desafios"** do README de [JavaScript](../../linguagens/javascript/README.md#nos-desafios), [TypeScript](../../linguagens/typescript/README.md#nos-desafios), [Dart](../../linguagens/dart/README.md#nos-desafios) ou [Go](../../linguagens/go/README.md#nos-desafios). No Java, use uma classe `Main` **sem `public`** para que o arquivo tenha o username como nome. O comando `java arquivo.java` é usado pela correção. Para saídas decimais com ponto, configure a formatação com `Locale.US`; a execução padrão do robô Java usa localidade pt-BR.
 
 Os testes verificam o **contrato mínimo** de entrada e saída em cada README. Você pode deixar seu projeto mais elaborado, mas não mostre mensagens como `Digite um número:` em stdout, porque a correção compara o texto exatamente. Funcionalidades extras e qualidade da modelagem podem ser revisadas por pessoas.
 

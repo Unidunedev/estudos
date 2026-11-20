@@ -1,6 +1,6 @@
 # 03 · Ajude o abrigo
 
-> Nível: ⭐⭐⭐ Modelagem de dados · Linguagens: C, Python e Java · Desafio 2 da Unidunedev
+> Nível: ⭐⭐⭐ Modelagem de dados · Linguagens: C, Python, Java, JavaScript, TypeScript, Dart e Go · Desafio 2 da Unidunedev
 
 ## A história
 
@@ -62,7 +62,7 @@ A pasta `testes/` contém três pares de entradas e saídas. Para executar no se
 python scripts/testar.py disciplinas/missoes/desafios/03-abrigo/solucoes/seu-username.py
 ```
 
-Substitua o username e a extensão pela linguagem escolhida. Em C, use `.c`; em Java, `.java`. Para Java, uma classe `Main` sem `public` funciona num arquivo com o username.
+Substitua o username e a extensão pela linguagem escolhida. Em C, use `.c`; em Java, `.java`; em JavaScript, `.js`; em TypeScript, `.ts`; em Dart, `.dart`; em Go, `.go`. Para Java, uma classe `Main` sem `public` funciona num arquivo com o username.
 
 ## ✨ Para ir além (opcional)
 

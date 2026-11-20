@@ -1,0 +1,2 @@
+Saldo: 0
+Bia: saldo final 0

@@ -1,0 +1,3 @@
+aberto: 2
+preparando: 1
+entregue: 1

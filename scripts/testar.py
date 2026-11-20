@@ -32,9 +32,14 @@ LINGUAGENS_POR_PASTA = {
     "linguagens/c": {".c"},
     "linguagens/python": {".py"},
     "linguagens/java": {".java"},
-    "disciplinas": {".c", ".py", ".java"},
+    "linguagens/javascript": {".js"},
+    "linguagens/typescript": {".ts"},
+    "linguagens/dart": {".dart"},
+    "linguagens/go": {".go"},
+    "disciplinas": {".c", ".py", ".java", ".js", ".ts", ".dart", ".go"},
+    "paradigmas": {".c", ".py", ".java", ".js", ".ts", ".dart", ".go"},
 }
-SUPORTADAS = {".c", ".py", ".java"}
+SUPORTADAS = {".c", ".py", ".java", ".js", ".ts", ".dart", ".go"}
 IGNORAR = {".gitkeep", "README.md"}
 
 try:
@@ -50,11 +55,62 @@ def normalizar(texto: str) -> list[str]:
     return linhas
 
 
+def versao_do_node(node: str) -> tuple[int, int]:
+    saida = subprocess.run([node, "--version"], capture_output=True, text=True).stdout
+    numeros = re.findall(r"\d+", saida)
+    return (int(numeros[0]), int(numeros[1])) if len(numeros) >= 2 else (0, 0)
+
+
+def compilar(comando: list[str]) -> bool:
+    """Compila uma vez antes dos testes e mostra os erros do compilador, se houver."""
+    resultado = subprocess.run(comando, capture_output=True, text=True, cwd=RAIZ)
+    if resultado.returncode != 0:
+        print("   📋 erro de compilação:")
+        mensagens = (resultado.stderr.strip() or resultado.stdout.strip()).splitlines()
+        for linha in mensagens[:15]:
+            print(f"      {linha}")
+        return False
+    return True
+
+
 def preparar(arquivo: Path, pasta_tmp: Path) -> tuple[list[str] | None, str]:
     """Devolve o comando para executar a solução (ou None e a mensagem de erro)."""
     relativo = arquivo.resolve().relative_to(RAIZ).as_posix()
     if arquivo.suffix == ".py":
         return [sys.executable, str(arquivo)], ""
+
+    if arquivo.suffix in {".js", ".ts"}:
+        node = shutil.which("node")
+        if not node:
+            pasta = "javascript" if arquivo.suffix == ".js" else "typescript"
+            return None, f"não encontrei o node. Veja linguagens/{pasta}/instalacao/ para instalar o Node.js."
+        if arquivo.suffix == ".js":
+            return [node, relativo], ""
+        # O Node 22.6+ roda TypeScript direto, apagando os tipos (sem conferir).
+        # A conferência de tipos fica com o editor e com o tsc (veja linguagens/typescript/).
+        versao = versao_do_node(node)
+        if versao < (22, 6):
+            return None, "para rodar .ts direto é preciso o Node.js 22.6 ou mais novo. Veja linguagens/typescript/instalacao/."
+        flags = ["--experimental-strip-types"] if versao < (23, 6) else []
+        return [node, *flags, "--no-warnings", relativo], ""
+
+    if arquivo.suffix == ".go":
+        go = shutil.which("go")
+        if not go:
+            return None, "não encontrei o go. Veja linguagens/go/instalacao/ para instalar."
+        executavel = pasta_tmp / ("programa.exe" if os.name == "nt" else "programa")
+        if not compilar([go, "build", "-o", str(executavel), relativo]):
+            return None, "não compilou. Veja a linha indicada (o Go também recusa variáveis e imports sem uso)."
+        return [str(executavel)], ""
+
+    if arquivo.suffix == ".dart":
+        dart = shutil.which("dart")
+        if not dart:
+            return None, "não encontrei o dart. Veja linguagens/dart/instalacao/ (o Flutter já traz o Dart)."
+        executavel = pasta_tmp / ("programa.exe" if os.name == "nt" else "programa")
+        if not compilar([dart, "compile", "exe", relativo, "-o", str(executavel)]):
+            return None, "não compilou. Corrija os erros acima (veja a linha indicada)."
+        return [str(executavel)], ""
 
     if arquivo.suffix == ".java":
         java = shutil.which("java")

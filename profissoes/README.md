@@ -1,0 +1,26 @@
+# 🥐 Profissões
+
+> Cada área da tecnologia, o que ela faz, onde fica no produto e **o que estudar aqui** para chegar nela.
+
+As trilhas completas (com o mapa do produto e um roadmap "do nosso jeito") ficam na **[padaria do Café de Estudos](https://estudos.unidunedev.workers.dev/#profissoes)**. Comece pelo pão francês: ele mostra o mapa inteiro.
+
+| Área | No Café | O que estudar neste repositório |
+|---|---|---|
+| **Como um software funciona** | [🥖 Pão francês](https://estudos.unidunedev.workers.dev/produto) | [fundamentos](../fundamentos/) e [lógica](../disciplinas/logica/) |
+| **QA e testes** | [🧀 Pão de queijo](https://estudos.unidunedev.workers.dev/qa) | [Python](../linguagens/python/), [JavaScript](../linguagens/javascript/), [Java](../linguagens/java/) |
+| **UI/UX Design** | [🌈 Macaron](https://estudos.unidunedev.workers.dev/ui-ux) | HTML e CSS (em breve) e a [lógica](../disciplinas/logica/) para conversar com o time |
+| **Front-end** | [🧁 Cupcake](https://estudos.unidunedev.workers.dev/front-end) | [JavaScript](../linguagens/javascript/) → [TypeScript](../linguagens/typescript/) |
+| **Mobile** | [🥐 Croissant](https://estudos.unidunedev.workers.dev/mobile) | [Dart](../linguagens/dart/) (Flutter) ou [JavaScript](../linguagens/javascript/) (React Native) |
+| **Back-end** | [🎂 Bolo de chocolate](https://estudos.unidunedev.workers.dev/back-end) | [Java](../linguagens/java/), [Python](../linguagens/python/), [Go](../linguagens/go/) ou [TypeScript](../linguagens/typescript/), mais [banco de dados](../bastidores/banco-de-dados-e-sql/) |
+| **DevOps** | [🍞 Pão de fermentação natural](https://estudos.unidunedev.workers.dev/devops) | [Python](../linguagens/python/) e [Go](../linguagens/go/), mais [Git](../ferramentas/git-e-github/) |
+| **Cibersegurança** | [🌀 Bolo de rolo](https://estudos.unidunedev.workers.dev/ciberseguranca) | [Segurança para devs](../bastidores/seguranca-para-devs/), [Python](../linguagens/python/) e [banco de dados](../bastidores/banco-de-dados-e-sql/) |
+
+## Vale para todas
+
+- [Git e GitHub](../ferramentas/git-e-github/): toda equipe usa.
+- [Programando com IA](../ferramentas/programando-com-ia/): toda equipe usa, e quem sabe revisar se destaca.
+- [Orientação a objetos](../paradigmas/orientacao-a-objetos/) e [algoritmos](../disciplinas/algoritmos/): aparecem em quase toda entrevista.
+
+---
+
+[⬅️ Início](../README.md)

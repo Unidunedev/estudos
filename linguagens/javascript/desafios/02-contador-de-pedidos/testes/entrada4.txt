@@ -1,0 +1,6 @@
+suco
+agua
+bolo
+agua
+fim
+nao conta

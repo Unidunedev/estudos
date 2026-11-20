@@ -25,10 +25,14 @@ Achou um erro, uma explicação confusa ou quer adicionar um exemplo? Faça um P
 - Diga no enunciado **exatamente** o formato da saída (casas decimais, maiúsculas, texto).
 - Nada de mensagens como `Digite um número:` na saída: elas quebram a comparação. Deixe isso claro no enunciado.
 
-## 📁 Criar uma pasta nova (linguagem ou disciplina)
+## 📁 Criar uma pasta nova
 
-- **Linguagem** (Python, JavaScript, Java...) → `linguagens/<nome>/`. Os desafios aceitam só essa linguagem.
-- **Disciplina** (banco de dados, estrutura de dados...) → `disciplinas/<nome>/`. Os desafios aceitam qualquer linguagem suportada.
+As pastas seguem o mapa do [Café de Estudos](https://estudos.unidunedev.workers.dev): o caminho da pasta aqui é o mesmo da trilha lá.
+
+- **Linguagem** (Kotlin, Swift, C#...) → `linguagens/<nome>/`. Os desafios aceitam só essa linguagem.
+- **Disciplina** (estrutura de dados, matemática discreta...) → `disciplinas/<nome>/`. Os desafios aceitam qualquer linguagem suportada.
+- **Paradigma** (programação funcional...) → `paradigmas/<nome>/`. Os desafios aceitam qualquer linguagem suportada.
+- **Ferramenta** (terminal, testes...) → `ferramentas/<nome>/`, e **bastidores** (arquitetura, design system...) → `bastidores/<nome>/`. Quando não der para corrigir por entrada e saída, os desafios viram missões práticas ou exercícios de revisão.
 
 Uma pasta nova só nasce quando tiver **um(a) dono(a)**: alguém que se compromete a revisar os PRs dela. Assim nenhuma pasta fica abandonada.
 

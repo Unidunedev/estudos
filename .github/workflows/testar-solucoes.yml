@@ -25,6 +25,19 @@ jobs:
           distribution: temurin
           java-version: "21"
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: stable
+
       - name: Testar as soluções do PR
         env:
           PR_AUTHOR: ${{ github.event.pull_request.user.login }}

@@ -1,0 +1,7 @@
+energetico: 80 mg
+energetico: 80 mg
+cafe: 95 mg
+cafe: 95 mg
+energetico: 80 mg
+Total: 430 mg
+Passou do limite! Hoje e dia de agua.
