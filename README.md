@@ -30,7 +30,8 @@ estudos/
 ├── paradigmas/       ← jeitos de organizar o código (orientação a objetos)
 ├── ferramentas/      ← o dia a dia de um dev (Git e GitHub, programar com IA)
 ├── bastidores/       ← como o sistema funciona por dentro (banco de dados, segurança)
-└── profissoes/       ← cada área da tecnologia e o que estudar para ela
+├── profissoes/       ← cada área da tecnologia e o que estudar para ela
+└── carreira/         ← o que você leva daqui: vitrine, inglês e plano de carreira
 ```
 
 | Pasta | O que tem | Linguagens aceitas nos desafios |
@@ -51,7 +52,10 @@ estudos/
 | [`ferramentas/programando-com-ia/`](ferramentas/programando-com-ia/) | Usar IA sem terceirizar o raciocínio, SDD e revisão | — (exercícios de revisão) |
 | [`bastidores/banco-de-dados-e-sql/`](bastidores/banco-de-dados-e-sql/) | Tabelas, `SELECT`, `JOIN` e modelagem | — |
 | [`bastidores/seguranca-para-devs/`](bastidores/seguranca-para-devs/) | Senhas, segredos, injeção, XSS e o OWASP Top 10 | — |
-| [`profissoes/`](profissoes/) | Front-end, back-end, mobile, QA, DevOps, cibersegurança... | — |
+| [`profissoes/`](profissoes/) | Front-end, back-end, mobile, QA, DevOps, cibersegurança, engenharia de IA... | — |
+| [`carreira/carreira-e-graduacao/`](carreira/carreira-e-graduacao/) | O mercado hoje, graduação, ser engenheiro, as profissões da IA e o plano de 6 meses | — (revisão da galera) |
+| [`carreira/linkedin-e-portfolio/`](carreira/linkedin-e-portfolio/) | Título, Sobre, competências, GitHub como portfólio, currículo e abordagem | — (revisão em dupla) |
+| [`carreira/ingles-para-devs/`](carreira/ingles-para-devs/) | Ler documentação, entender erro, escrever commit e PR, reunião e entrevista | — (prática em inglês) |
 
 > "Todas" = C, Python, Java, JavaScript, TypeScript, Dart e Go.
 
@@ -60,6 +64,8 @@ Cada linguagem tem um **`sobre.md`**: história, como ela roda, onde é usada no
 > 💡 **Linguagem ou disciplina?** "Quero aprender C" → `linguagens/`. "Tenho prova de lógica" → `disciplinas/`. Os desafios de uma linguagem aceitam só ela; os de disciplina e de paradigma aceitam qualquer linguagem suportada.
 
 > 🧭 Quer saber **o que estudar para seguir uma carreira** (front-end, back-end, mobile...)? Veja a pasta [`profissoes/`](profissoes/).
+
+> 🛍️ Já está pensando no mercado? A pasta [`carreira/`](carreira/) é o "para viagem": o que mudou no mercado com a IA, se vale fazer graduação, como montar a vitrine (LinkedIn e portfólio) e o inglês que o trabalho pede.
 
 ## 🧩 Como cada pasta funciona
 

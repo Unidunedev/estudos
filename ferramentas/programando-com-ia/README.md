@@ -14,6 +14,9 @@ A IA escreve código rápido, mas não prova o que faz. Esta trilha ensina a usa
 - Alucinações, pacotes inventados, código inseguro e quando não usar IA
 - SDD: PRD, Tech Spec, Tasks e execução com evidência
 - O ciclo de trabalho com IA nas empresas
+- Engenharia de contexto: escolher o que a IA vê, e o que deixar de fora
+- Agentes, ferramentas e MCP, com os limites que você precisa impor
+- Uma tarefa de verdade do começo ao fim, com revisão e Pull Request
 
 ## Antes de começar
 
@@ -32,6 +35,11 @@ O material fica no **[Café de Estudos](https://estudos.unidunedev.workers.dev/i
 | 4 | [Riscos e quando não usar](https://estudos.unidunedev.workers.dev/ia/riscos-e-quando-nao-usar) | Alucinações, pacotes falsos, código inseguro e dados que não são seus. |
 | 5 | [SDD: primeiro a spec, depois o código](https://estudos.unidunedev.workers.dev/ia/sdd-primeiro-a-spec) | PRD, Tech Spec, Tasks e execução, como as equipes trabalham com IA. |
 | 6 | [IA no dia a dia profissional](https://estudos.unidunedev.workers.dev/ia/ia-no-dia-a-dia-profissional) | Chat, autocompletar, agentes e o ciclo de trabalho de verdade. |
+| 7 | [Engenharia de contexto: o que a IA vê](https://estudos.unidunedev.workers.dev/ia/engenharia-de-contexto) | A bancada tem tamanho: escolher o que sobe nela é o trabalho avançado. |
+| 8 | [Agentes, ferramentas e MCP](https://estudos.unidunedev.workers.dev/ia/agentes-ferramentas-e-mcp) | O ciclo do agente, as ferramentas que ele pede e os limites que você impõe. |
+| 9 | [Uma tarefa de verdade, do pedido ao Pull Request](https://estudos.unidunedev.workers.dev/ia/do-pedido-ao-pull-request) | Tudo junto num exemplo completo: spec, contexto, execução, revisão e PR. |
+
+> As aulas 7, 8 e 9 são o **nível avançado** da trilha: engenharia de contexto, agentes com MCP e o ciclo completo de uma tarefa real.
 
 ## Desafios
 

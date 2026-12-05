@@ -33,6 +33,7 @@ As pastas seguem o mapa do [Café de Estudos](https://estudos.unidunedev.workers
 - **Disciplina** (estrutura de dados, matemática discreta...) → `disciplinas/<nome>/`. Os desafios aceitam qualquer linguagem suportada.
 - **Paradigma** (programação funcional...) → `paradigmas/<nome>/`. Os desafios aceitam qualquer linguagem suportada.
 - **Ferramenta** (terminal, testes...) → `ferramentas/<nome>/`, e **bastidores** (arquitetura, design system...) → `bastidores/<nome>/`. Quando não der para corrigir por entrada e saída, os desafios viram missões práticas ou exercícios de revisão.
+- **Carreira** (entrevistas, salário, trabalho remoto...) → `carreira/<nome>/`. Aqui nada tem correção automática: o desafio termina num arquivo, num link ou num perfil, e **quem revisa é a galera**, com um elogio específico e uma sugestão concreta.
 
 Uma pasta nova só nasce quando tiver **um(a) dono(a)**: alguém que se compromete a revisar os PRs dela. Assim nenhuma pasta fica abandonada.
 

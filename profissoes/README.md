@@ -14,12 +14,16 @@ As trilhas completas (com o mapa do produto e um roadmap "do nosso jeito") ficam
 | **Back-end** | [🎂 Bolo de chocolate](https://estudos.unidunedev.workers.dev/back-end) | [Java](../linguagens/java/), [Python](../linguagens/python/), [Go](../linguagens/go/) ou [TypeScript](../linguagens/typescript/), mais [banco de dados](../bastidores/banco-de-dados-e-sql/) |
 | **DevOps** | [🍞 Pão de fermentação natural](https://estudos.unidunedev.workers.dev/devops) | [Python](../linguagens/python/) e [Go](../linguagens/go/), mais [Git](../ferramentas/git-e-github/) |
 | **Cibersegurança** | [🌀 Bolo de rolo](https://estudos.unidunedev.workers.dev/ciberseguranca) | [Segurança para devs](../bastidores/seguranca-para-devs/), [Python](../linguagens/python/) e [banco de dados](../bastidores/banco-de-dados-e-sql/) |
+| **Engenharia de IA** | [🍰 Bolo de pote](https://estudos.unidunedev.workers.dev/ia-engenharia) | [Python](../linguagens/python/), [banco de dados](../bastidores/banco-de-dados-e-sql/) e [Programando com IA](../ferramentas/programando-com-ia/) |
 
 ## Vale para todas
 
 - [Git e GitHub](../ferramentas/git-e-github/): toda equipe usa.
 - [Programando com IA](../ferramentas/programando-com-ia/): toda equipe usa, e quem sabe revisar se destaca.
 - [Orientação a objetos](../paradigmas/orientacao-a-objetos/) e [algoritmos](../disciplinas/algoritmos/): aparecem em quase toda entrevista.
+- [Carreira](../carreira/): depois de escolher a área, o "para viagem" — o mercado hoje, a vitrine (LinkedIn e portfólio) e o inglês que o trabalho pede.
+
+> 🍰 **Engenharia de IA não é porta de entrada.** Quase toda vaga da área pede experiência, e a maior parte dos requisitos é engenharia de software comum. Entre por uma área clássica e especialize depois — a trilha explica o caminho.
 
 ---
 
