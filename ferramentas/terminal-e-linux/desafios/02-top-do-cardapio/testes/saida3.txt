@@ -1,0 +1,3 @@
+coxinha: 15
+esfiha: 15
+pastel: 15

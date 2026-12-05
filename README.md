@@ -27,9 +27,9 @@ estudos/
 ├── fundamentos/      ← leitura: como a programação funciona
 ├── disciplinas/      ← matérias que valem para qualquer linguagem (lógica, algoritmos, missões)
 ├── linguagens/       ← uma pasta por linguagem (C, Python, Java, JavaScript, TypeScript, Dart, Go)
-├── paradigmas/       ← jeitos de organizar o código (orientação a objetos)
-├── ferramentas/      ← o dia a dia de um dev (Git e GitHub, programar com IA)
-├── bastidores/       ← como o sistema funciona por dentro (banco de dados, segurança)
+├── paradigmas/       ← jeitos de organizar o código (orientação a objetos, funcional)
+├── ferramentas/      ← o dia a dia de um dev (Git, IA, terminal, testes)
+├── bastidores/       ← como o sistema funciona por dentro (banco, segurança, arquitetura, design system)
 ├── profissoes/       ← cada área da tecnologia e o que estudar para ela
 └── carreira/         ← o que você leva daqui: vitrine, inglês e plano de carreira
 ```
@@ -48,16 +48,21 @@ estudos/
 | [`linguagens/dart/`](linguagens/dart/) | A linguagem do Flutter: null safety, classes e o primeiro app | Dart |
 | [`linguagens/go/`](linguagens/go/) | Simples e rápida: slices, erros como valores e goroutines | Go |
 | [`paradigmas/orientacao-a-objetos/`](paradigmas/orientacao-a-objetos/) | Classes, encapsulamento, herança, polimorfismo e modelagem | Todas |
+| [`paradigmas/programacao-funcional/`](paradigmas/programacao-funcional/) | Função pura, imutabilidade, `map`/`filter`/`reduce`, composição e erro como valor | Todas |
 | [`ferramentas/git-e-github/`](ferramentas/git-e-github/) | Commits, branches, PRs e conflitos | — (a prova é o seu PR) |
-| [`ferramentas/programando-com-ia/`](ferramentas/programando-com-ia/) | Usar IA sem terceirizar o raciocínio, SDD e revisão | — (exercícios de revisão) |
+| [`ferramentas/programando-com-ia/`](ferramentas/programando-com-ia/) | Usar IA sem terceirizar o raciocínio, SDD, contexto, agentes e revisão | — (exercícios de revisão) |
+| [`ferramentas/terminal-e-linux/`](ferramentas/terminal-e-linux/) | Navegar, filtrar com canos, permissões, processos, scripts e SSH | Shell (`.sh`, com bash) |
+| [`ferramentas/testes-e-depuracao/`](ferramentas/testes-e-depuracao/) | Testes automatizados, casos de borda, dublês, depuração científica, TDD e CI | Todas (desafios de caça ao bug) |
 | [`bastidores/banco-de-dados-e-sql/`](bastidores/banco-de-dados-e-sql/) | Tabelas, `SELECT`, `JOIN` e modelagem | — |
 | [`bastidores/seguranca-para-devs/`](bastidores/seguranca-para-devs/) | Senhas, segredos, injeção, XSS e o OWASP Top 10 | — |
+| [`bastidores/arquitetura-de-software/`](bastidores/arquitetura-de-software/) | Acoplamento, camadas, monolito x serviços, cache, consistência e ADR | — (projeto e defesa) |
+| [`bastidores/design-system/`](bastidores/design-system/) | Tokens, componentes, estados, acessibilidade e documentação | — (revisão em dupla) |
 | [`profissoes/`](profissoes/) | Front-end, back-end, mobile, QA, DevOps, cibersegurança, engenharia de IA... | — |
 | [`carreira/carreira-e-graduacao/`](carreira/carreira-e-graduacao/) | O mercado hoje, graduação, ser engenheiro, as profissões da IA e o plano de 6 meses | — (revisão da galera) |
 | [`carreira/linkedin-e-portfolio/`](carreira/linkedin-e-portfolio/) | Título, Sobre, competências, GitHub como portfólio, currículo e abordagem | — (revisão em dupla) |
 | [`carreira/ingles-para-devs/`](carreira/ingles-para-devs/) | Ler documentação, entender erro, escrever commit e PR, reunião e entrevista | — (prática em inglês) |
 
-> "Todas" = C, Python, Java, JavaScript, TypeScript, Dart e Go.
+> "Todas" = C, Python, Java, JavaScript, TypeScript, Dart e Go. A pasta de **Terminal e Linux** é a exceção: lá a solução é um script de shell (`.sh`), rodado com bash — no Windows, use o Git Bash ou o WSL.
 
 Cada linguagem tem um **`sobre.md`**: história, como ela roda, onde é usada no mercado, frameworks, trilhas de carreira e o que os cursos raramente contam.
 

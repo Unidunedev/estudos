@@ -1,0 +1,3 @@
+xis: 10.00
+ypsilon: 10.00
+Campea: xis

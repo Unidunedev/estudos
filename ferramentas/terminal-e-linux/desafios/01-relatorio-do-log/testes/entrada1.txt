@@ -1,0 +1,5 @@
+192.168.0.14 GET /produtos 200
+192.168.0.22 GET /login 200
+192.168.0.14 POST /login 401
+10.0.0.3 GET /produtos 200
+192.168.0.14 GET /carrinho 500

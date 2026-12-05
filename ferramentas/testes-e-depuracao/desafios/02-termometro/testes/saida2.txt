@@ -1,0 +1,3 @@
+Maxima: -2.0
+Minima: -15.5
+Abaixo de zero: 3

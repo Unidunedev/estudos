@@ -1,0 +1,3 @@
+Requisicoes: 2
+Erros: 1
+IP campeao: 10.0.0.1 (1)

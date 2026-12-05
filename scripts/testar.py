@@ -38,6 +38,9 @@ LINGUAGENS_POR_PASTA = {
     "linguagens/go": {".go"},
     "disciplinas": {".c", ".py", ".java", ".js", ".ts", ".dart", ".go"},
     "paradigmas": {".c", ".py", ".java", ".js", ".ts", ".dart", ".go"},
+    # Terminal e Linux: a solução é um script de shell.
+    "ferramentas/terminal-e-linux": {".sh"},
+    "ferramentas/testes-e-depuracao": {".c", ".py", ".java", ".js", ".ts", ".dart", ".go"},
 }
 SUPORTADAS = {".c", ".py", ".java", ".js", ".ts", ".dart", ".go"}
 IGNORAR = {".gitkeep", "README.md"}
@@ -78,6 +81,12 @@ def preparar(arquivo: Path, pasta_tmp: Path) -> tuple[list[str] | None, str]:
     relativo = arquivo.resolve().relative_to(RAIZ).as_posix()
     if arquivo.suffix == ".py":
         return [sys.executable, str(arquivo)], ""
+
+    if arquivo.suffix == ".sh":
+        bash = shutil.which("bash")
+        if not bash:
+            return None, "não encontrei o bash. No Windows, use o Git Bash ou o WSL (veja ferramentas/terminal-e-linux/)."
+        return [bash, relativo], ""
 
     if arquivo.suffix in {".js", ".ts"}:
         node = shutil.which("node")
