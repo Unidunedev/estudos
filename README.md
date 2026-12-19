@@ -92,6 +92,8 @@ linguagens/c/
 
 ## 🚀 Enviando sua solução
 
+> **Primeira vez?** O [passo a passo das missões](disciplinas/missoes/COMO-ENVIAR.md) mostra o caminho inteiro pelo navegador, sem terminal: fork, arquivo e Pull Request.
+
 1. Faça **fork** deste repositório e clone o **seu fork**.
 2. Crie uma branch: `git switch -c solucao/c-01-seu-username`
 3. Crie o arquivo na pasta `solucoes/` do desafio, com o **seu username do GitHub em minúsculas**:

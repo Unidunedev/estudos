@@ -1,6 +1,10 @@
 ## O que este PR faz?
 
-<!-- Ex.: "Minha solução de linguagens/c/01-ola-mundo" ou "Material sobre ponteiros" -->
+<!-- Ex.: "Missão 13 · Salve o gatinho · Python", "Minha solução de linguagens/c/01-ola-mundo" ou "Material sobre ponteiros" -->
+
+## Como pensei
+
+<!-- Opcional, mas a gente adora ler: como você resolveu, o que foi difícil e o que aprendeu. -->
 
 ## Checklist
 
