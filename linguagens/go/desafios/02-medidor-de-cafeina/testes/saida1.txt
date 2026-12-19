@@ -1,0 +1,5 @@
+cafe: 95 mg
+energetico: 80 mg
+agua: 0 mg
+cha: 40 mg
+Total: 215 mg

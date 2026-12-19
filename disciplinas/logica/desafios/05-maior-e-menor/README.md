@@ -1,6 +1,6 @@
 # 05 · Maior e menor
 
-> Nível: ⭐⭐ · Assuntos: vetores, repetição · Criado por: @clehdev · Linguagens: C, Python ou Java
+> Nível: ⭐⭐ · Assuntos: vetores, repetição · Criado por: @clehdev · Linguagens: C, Python, Java, JavaScript, TypeScript, Dart ou Go
 
 ## Enunciado
 

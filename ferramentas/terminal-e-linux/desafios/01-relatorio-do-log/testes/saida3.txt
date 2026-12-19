@@ -1,0 +1,3 @@
+Requisicoes: 4
+Erros: 0
+IP campeao: 172.16.0.9 (3)

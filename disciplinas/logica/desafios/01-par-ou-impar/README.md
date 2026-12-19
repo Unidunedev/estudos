@@ -1,6 +1,6 @@
 # 01 · Par ou ímpar
 
-> Nível: ⭐ · Assuntos: operador `%`, condicionais · Criado por: @clehdev · Linguagens: C, Python ou Java
+> Nível: ⭐ · Assuntos: operador `%`, condicionais · Criado por: @clehdev · Linguagens: C, Python, Java, JavaScript, TypeScript, Dart ou Go
 
 ## Enunciado
 

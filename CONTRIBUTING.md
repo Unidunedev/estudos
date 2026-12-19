@@ -25,10 +25,20 @@ Achou um erro, uma explicação confusa ou quer adicionar um exemplo? Faça um P
 - Diga no enunciado **exatamente** o formato da saída (casas decimais, maiúsculas, texto).
 - Nada de mensagens como `Digite um número:` na saída: elas quebram a comparação. Deixe isso claro no enunciado.
 
-## 📁 Criar uma pasta nova (linguagem ou disciplina)
+## 📁 Criar uma pasta nova
 
-- **Linguagem** (Python, JavaScript, Java...) → `linguagens/<nome>/`. Os desafios aceitam só essa linguagem.
-- **Disciplina** (banco de dados, estrutura de dados...) → `disciplinas/<nome>/`. Os desafios aceitam qualquer linguagem suportada.
+As pastas seguem o mapa do [Café de Estudos](https://estudos.unidunedev.workers.dev): o caminho da pasta aqui é o mesmo da trilha lá.
+
+- **Linguagem** (Kotlin, Swift, C#...) → `linguagens/<nome>/`. Os desafios aceitam só essa linguagem.
+- **Disciplina** (estrutura de dados, matemática discreta...) → `disciplinas/<nome>/`. Os desafios aceitam qualquer linguagem suportada.
+- **Paradigma** (programação funcional...) → `paradigmas/<nome>/`. Os desafios aceitam qualquer linguagem suportada.
+- **Ferramenta** (terminal, testes...) → `ferramentas/<nome>/`, e **bastidores** (arquitetura, design system...) → `bastidores/<nome>/`. Quando não der para corrigir por entrada e saída, os desafios viram missões práticas ou exercícios de revisão.
+- **Carreira** (entrevistas, salário, trabalho remoto...) → `carreira/<nome>/`. Aqui nada tem correção automática: o desafio termina num arquivo, num link ou num perfil, e **quem revisa é a galera**, com um elogio específico e uma sugestão concreta.
+
+Dois formatos especiais de desafio já existem no repositório e podem ser reaproveitados:
+
+- **Desafio de shell** (`ferramentas/terminal-e-linux/`): a solução é um `.sh` rodado com bash, com entrada e saída padrão como em qualquer outro desafio.
+- **Desafio de bug** (`ferramentas/testes-e-depuracao/`): o enunciado mostra um código que parece certo e erra; quem resolve escreve a versão correta e explica o bug no PR. Traga pelo menos um teste que revele o problema.
 
 Uma pasta nova só nasce quando tiver **um(a) dono(a)**: alguém que se compromete a revisar os PRs dela. Assim nenhuma pasta fica abandonada.
 

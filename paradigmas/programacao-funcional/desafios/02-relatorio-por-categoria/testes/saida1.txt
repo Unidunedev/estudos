@@ -1,0 +1,4 @@
+doce: 38.70
+bebida: 29.90
+salgado: 12.80
+Campea: doce

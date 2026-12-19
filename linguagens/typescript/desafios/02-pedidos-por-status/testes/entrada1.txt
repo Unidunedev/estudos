@@ -1,0 +1,5 @@
+1 aberto
+2 entregue
+3 aberto
+4 preparando
+FIM

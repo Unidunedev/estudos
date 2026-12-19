@@ -1,0 +1,8 @@
+Saldo insuficiente
+Valor invalido
+Valor invalido
+Guardado: 20
+Meta de 20 alcancada!
+Retirado: 20
+Guardado: 25
+Caio: saldo final 25

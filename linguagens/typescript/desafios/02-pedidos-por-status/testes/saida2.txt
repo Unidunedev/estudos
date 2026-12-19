@@ -1,0 +1,4 @@
+aberto: 0
+preparando: 0
+entregue: 2
+invalidos: 2

@@ -6,7 +6,7 @@
 
 Lógica de programação é a habilidade de **quebrar um problema em passos** que um computador consegue seguir. É a parte que **não muda** de uma linguagem para outra: quem tem boa lógica aprende qualquer sintaxe.
 
-Os desafios desta pasta podem ser resolvidos em **C** (`.c`), **Python** (`.py`) ou **Java** (`.java`).
+Os desafios desta pasta podem ser resolvidos em **C** (`.c`), **Python** (`.py`), **Java** (`.java`), **JavaScript** (`.js`), **TypeScript** (`.ts`), **Dart** (`.dart`) ou **Go** (`.go`).
 
 ## Antes de começar
 
@@ -15,10 +15,13 @@ Os desafios desta pasta podem ser resolvidos em **C** (`.c`), **Python** (`.py`)
   - **C:** veja a [instalação do C](../../linguagens/c/README.md#antes-de-começar)
   - **Python:** veja a [instalação do Python](../../linguagens/python/README.md#antes-de-começar)
   - **Java:** veja a [instalação do Java](../../linguagens/java/README.md#antes-de-começar)
+  - **JavaScript ou TypeScript:** veja a [instalação do Node.js](../../linguagens/javascript/README.md#antes-de-começar)
+  - **Dart:** veja a [instalação do Dart](../../linguagens/dart/README.md#antes-de-começar)
+  - **Go:** veja a [instalação do Go](../../linguagens/go/README.md#antes-de-começar)
 
 ## Roteiro
 
-Siga na ordem. Cada material tem exemplos em **pseudocódigo, C e Python**, lado a lado, e termina com um teste rápido.
+Siga na ordem. Cada material tem exemplos em **pseudocódigo, C e Python**, lado a lado, e termina com um teste rápido. A mesma trilha, com quiz e exemplos que rodam no navegador, está no [Café de Estudos](https://estudos.unidunedev.workers.dev/logica). Depois dela, o próximo passo é [Algoritmos e estruturas de dados](../algoritmos/).
 
 | # | Assunto | Material | Desafios |
 |---|---|---|---|
@@ -44,7 +47,21 @@ python minha-solucao.py
 
 # Java
 java minha-solucao.java
+
+# JavaScript
+node minha-solucao.js
+
+# TypeScript (Node 22.6 ou mais novo)
+node minha-solucao.ts
+
+# Dart
+dart run minha-solucao.dart
+
+# Go
+go run minha-solucao.go
 ```
+
+> 💡 Cada linguagem lê a entrada de um jeito. Veja a seção **"Nos desafios"** do README da linguagem: [JavaScript](../../linguagens/javascript/README.md#nos-desafios) · [TypeScript](../../linguagens/typescript/README.md#nos-desafios) · [Dart](../../linguagens/dart/README.md#nos-desafios) · [Go](../../linguagens/go/README.md#nos-desafios).
 
 > 💡 Para testar com a entrada de um teste sem digitar: `python minha-solucao.py < testes/entrada1.txt`. O `<` manda o conteúdo do arquivo como se fosse o teclado.
 

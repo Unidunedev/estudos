@@ -1,0 +1,3 @@
+Subtotal: 36.90
+Desconto: 3.69
+Total: 33.21

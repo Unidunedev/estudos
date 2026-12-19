@@ -1,0 +1,4 @@
+Cafe;5;1
+Bolo;8.9;1
+Suco;7.5;4
+FIM

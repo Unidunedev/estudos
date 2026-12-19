@@ -1,0 +1,5 @@
+Cafe P: R$ 5.00
+Cafe G: R$ 9.00
+Bebida desconhecida: vitamina
+Cha G: R$ 6.00 (bule para a mesa)
+Total: R$ 20.00

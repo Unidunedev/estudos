@@ -1,0 +1,3 @@
+cafe: 3
+cha: 1
+suco: 1

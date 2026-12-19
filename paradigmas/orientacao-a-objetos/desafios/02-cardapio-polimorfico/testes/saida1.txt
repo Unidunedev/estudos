@@ -1,0 +1,4 @@
+Cafe M: R$ 7.00
+Cha P: R$ 6.00 (bule para a mesa)
+Smoothie G: R$ 14.00
+Total: R$ 27.00

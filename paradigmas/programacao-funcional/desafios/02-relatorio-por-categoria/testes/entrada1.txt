@@ -1,0 +1,6 @@
+5
+cafe bebida 2 5.50
+cha bebida 1 4.90
+bolo doce 3 12.90
+pao salgado 4 3.20
+suco bebida 2 7.00

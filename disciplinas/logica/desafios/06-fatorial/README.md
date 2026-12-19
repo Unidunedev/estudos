@@ -1,6 +1,6 @@
 # 06 · Fatorial
 
-> Nível: ⭐⭐ · Assuntos: funções, repetição · Criado por: @clehdev · Linguagens: C, Python ou Java
+> Nível: ⭐⭐ · Assuntos: funções, repetição · Criado por: @clehdev · Linguagens: C, Python, Java, JavaScript, TypeScript, Dart ou Go
 
 ## Enunciado
 
