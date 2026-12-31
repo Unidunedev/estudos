@@ -1,6 +1,6 @@
 # 13 · Salve o gatinho 🐾
 
-> Nível: ⭐ Primeiros passos · Linguagens: C, Python e Java · Desafio 2 da Unidunedev
+> Nível: ⭐ Primeiros passos · Linguagens: C, Python, Java, JavaScript, TypeScript, Dart e Go · Desafio 2 da Unidunedev
 
 ## A história
 
@@ -70,18 +70,20 @@ Quando a escada é menor que o necessário, a distância que falta pode ser calc
 
 ## 🧪 Testes
 
-A pasta `testes/` contém três pares de entrada e saída. Use o mesmo padrão dos outros desafios:
+A pasta `testes/` contém três pares de entrada e saída. Para executar no seu fork:
 
 ```bash
 python scripts/testar.py disciplinas/missoes/desafios/13-gatinho/solucoes/seu-username.py
 ```
 
-Substitua o username e a extensão conforme a linguagem. Em C use `.c`, em Python `.py` e em Java `.java`. No Java, use uma classe `Main` sem `public` e formatação `Locale.US` para valores decimais.
+Substitua o username e a extensão pela linguagem escolhida. Em C, use `.c`; em Java, `.java`; em JavaScript, `.js`; em TypeScript, `.ts`; em Dart, `.dart`; em Go, `.go`. No Java, use uma classe `Main` sem `public` e formatação `Locale.US` para valores decimais.
 
 ## ✨ Depois, se quiser
 
 Organize a comparação em uma função. Teste também valores iguais e a altura zero.
 
-**A entrega só estará aberta quando a comunidade anunciar o Desafio 2.**
+## 📬 Enviar
+
+Terminou? Veja o [passo a passo de envio](../../COMO-ENVIAR.md): fork, arquivo com a solução e Pull Request, tudo pelo navegador.
 
 [Voltar ao cardápio das missões](../../README.md)
